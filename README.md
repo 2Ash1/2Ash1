@@ -1,4 +1,4 @@
-# bigwhaleking registry
+# 2Ash1 registry
 
 ## introduce me
   1. I'm interested in computer programming
